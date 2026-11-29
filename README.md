@@ -33,7 +33,7 @@ I have also added several fixes of my own, including duplicated prop cleanup, pe
 We're looking for anyone willing to help this project made by the community for the community.
 Join our Discord server and help "rebuild" Los Santos. Click the image to join :)
 
-[![Join Discord](https://i.imgur.com/j0Iom2Y.png)](https://discord.gg/upaKdXYfu6)
+[![Join Discord](https://i.imgur.com/j0Iom2Y.png)](https://discord.gg/cMqazwj6c7)
 
 ---
 
